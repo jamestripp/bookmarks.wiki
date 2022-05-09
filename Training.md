@@ -1,0 +1,1 @@
+* [Intermediate Python Development](https://carpentries-incubator.github.io/python-intermediate-development/?msclkid=cea018f6cf8d11ecaf192da9433ce65c)
